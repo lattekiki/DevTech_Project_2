@@ -16,7 +16,7 @@ def main():
         spec_ratings = content[spec_row]["Rating"].dropna()
         list_of_rating = spec_ratings.tolist()
         if list_of_rating:
-            average = sum(list_of_rating)/len(list_of_rating)
+            average = sum(list_of_rating)/(list_of_rating)
             rounded = round(average, 1)
             print(f"{items_in_genre[i]} 's average rating is {rounded}")
             genre_names.append(items_in_genre[i])
